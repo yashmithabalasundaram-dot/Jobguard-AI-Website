@@ -20,7 +20,11 @@ export const AiCareerPage: React.FC = () => {
 
   const handleUploadResume = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!resumeFile) return showToast('Select a PDF/DOCX resume');
+    if (!resumeFile) return showToast('Please insert an appropriate PDF or Word resume.');
+    const ext = resumeFile.name.split('.').pop()?.toLowerCase() || '';
+    if (!['pdf', 'doc', 'docx'].includes(ext)) {
+      return showToast('Only PDF or Word (.doc, .docx) resumes are allowed.');
+    }
     const fd = new FormData();
     fd.append('resume', resumeFile);
     try {
@@ -29,10 +33,10 @@ export const AiCareerPage: React.FC = () => {
         setResumeInfo(res.data.data);
         showToast('Resume uploaded & analyzed!');
       } else {
-        showToast(res.data?.message || 'Upload failed');
+        showToast(res.data?.message || 'This is not a valid resume. Please insert an appropriate resume.');
       }
-    } catch {
-      showToast('Resume upload failed');
+    } catch (err: any) {
+      showToast(err.response?.data?.message || 'Invalid resume file. Please insert an appropriate PDF or Word resume.');
     }
   };
 
