@@ -45,7 +45,7 @@ export const AppLayout: React.FC = () => {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:aurora-bg dark:text-slate-100">
       {/* Mobile topbar */}
-      <header className="sticky top-0 z-30 flex items-center justify-between border-b border-slate-200 bg-white/90 px-4 py-3 backdrop-blur dark:border-indigo-500/20 dark:bg-[#070D22]/90 lg:hidden">
+      <header className="sticky top-0 z-30 flex items-center justify-between border-b border-white/40 bg-white/70 px-4 py-3 backdrop-blur-xl shadow-sm dark:border-indigo-400/20 dark:bg-[#070D22]/65 lg:hidden">
         <div className="flex items-center gap-2.5">
           <BrandLogo size={34} />
           <span className="font-bold tracking-tight">JobGuard AI</span>
@@ -68,7 +68,7 @@ export const AppLayout: React.FC = () => {
         <aside
           className={`${
             mobileOpen ? 'fixed inset-y-0 left-0 z-40 block' : 'hidden'
-          } w-64 shrink-0 border-r border-slate-200 bg-white p-4 dark:border-indigo-500/20 dark:bg-[#0B112B]/95 lg:sticky lg:top-0 lg:block lg:h-screen`}
+          } w-64 shrink-0 border-r border-white/40 bg-white/75 backdrop-blur-xl shadow-lg shadow-indigo-950/5 p-4 dark:border-indigo-400/20 dark:bg-[#0B112B]/70 lg:sticky lg:top-0 lg:block lg:h-screen`}
         >
           <div className="mb-6 flex items-center gap-3 px-2">
             <BrandLogo size={40} />
