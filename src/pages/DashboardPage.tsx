@@ -85,17 +85,17 @@ export const DashboardPage: React.FC = () => {
 
       {/* Metrics Grid */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <div onClick={() => navigate('/saved')} className="cursor-pointer rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <div onClick={() => navigate('/saved')} className="glass-surface cursor-pointer rounded-2xl p-5 transition hover:border-indigo-400">
           <Bookmark className="h-5 w-5 text-indigo-500" />
           <p className="mt-3 text-2xl font-extrabold">{stats?.totalSavedJobs ?? 0}</p>
           <p className="text-xs text-slate-500 dark:text-slate-300">Saved Jobs</p>
         </div>
-        <div onClick={() => navigate('/tracker')} className="cursor-pointer rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <div onClick={() => navigate('/tracker')} className="glass-surface cursor-pointer rounded-2xl p-5 transition hover:border-indigo-400">
           <Briefcase className="h-5 w-5 text-sky-500" />
           <p className="mt-3 text-2xl font-extrabold">{stats?.totalApplications ?? 0}</p>
           <p className="text-xs text-slate-500 dark:text-slate-300">Applied</p>
         </div>
-        <div onClick={() => navigate('/placements')} className="cursor-pointer rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <div onClick={() => navigate('/placements')} className="glass-surface cursor-pointer rounded-2xl p-5 transition hover:border-indigo-400">
           <GraduationCap className="h-5 w-5 text-amber-500" />
           <p className="mt-3 text-2xl font-extrabold">{stats?.totalPlacements ?? 0}</p>
           <p className="text-xs text-slate-500 dark:text-slate-300">Placements</p>
@@ -104,16 +104,16 @@ export const DashboardPage: React.FC = () => {
 
       {/* Quick Actions */}
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <button onClick={() => navigate('/jobs')} className="flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 text-sm font-semibold shadow-sm hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <button onClick={() => navigate('/jobs')} className="glass-surface flex items-center gap-2.5 rounded-2xl p-4 text-sm font-semibold transition hover:border-indigo-400">
           <Search className="h-5 w-5 text-indigo-500" /> Search Jobs
         </button>
-        <button onClick={() => navigate('/ai')} className="flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 text-sm font-semibold shadow-sm hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <button onClick={() => navigate('/ai')} className="glass-surface flex items-center gap-2.5 rounded-2xl p-4 text-sm font-semibold transition hover:border-indigo-400">
           <Upload className="h-5 w-5 text-sky-500" /> Upload Resume
         </button>
-        <button onClick={() => navigate('/ai?tab=courses')} className="flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 text-sm font-semibold shadow-sm hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <button onClick={() => navigate('/ai?tab=courses')} className="glass-surface flex items-center gap-2.5 rounded-2xl p-4 text-sm font-semibold transition hover:border-indigo-400">
           <GraduationCap className="h-5 w-5 text-amber-500" /> Free Courses
         </button>
-        <button onClick={() => navigate('/ai?tab=skills')} className="flex items-center gap-2.5 rounded-2xl border border-slate-200 bg-white p-4 text-sm font-semibold shadow-sm hover:border-indigo-400 dark:border-indigo-500/20 dark:bg-[#111836]">
+        <button onClick={() => navigate('/ai?tab=skills')} className="glass-surface flex items-center gap-2.5 rounded-2xl p-4 text-sm font-semibold transition hover:border-indigo-400">
           <Sparkles className="h-5 w-5 text-purple-500" /> Skill Gaps
         </button>
       </div>

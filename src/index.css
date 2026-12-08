@@ -8,4 +8,8 @@
       radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.2), transparent 40%),
       linear-gradient(160deg, #070d22 0%, #151942 55%, #1e1b4b 100%);
   }
+
+  .glass-surface {
+    @apply border border-white/60 bg-white/75 backdrop-blur-xl shadow-lg shadow-indigo-950/5 dark:border-indigo-400/25 dark:bg-[#0B112B]/65;
+  }
 }

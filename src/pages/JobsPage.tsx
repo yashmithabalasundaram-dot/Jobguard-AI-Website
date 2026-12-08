@@ -59,19 +59,19 @@ export const JobsPage: React.FC = () => {
 
       <div className="flex flex-col gap-3 sm:flex-row">
         <div className="relative flex-1">
-          <Search className="absolute left-3.5 top-3 h-4 w-4 text-slate-400" />
+          <Search className="absolute left-3.5 top-3 h-4 w-4 text-slate-400 z-10" />
           <input
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search by role, company, skills..."
-            className="w-full rounded-2xl border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm outline-none focus:border-indigo-500 dark:border-indigo-500/30 dark:bg-[#111836]"
+            className="glass-surface w-full rounded-2xl py-2.5 pl-10 pr-4 text-sm outline-none focus:border-indigo-500"
           />
         </div>
         <select
           value={workMode}
           onChange={(e) => setWorkMode(e.target.value)}
-          className="rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium outline-none focus:border-indigo-500 dark:border-indigo-500/30 dark:bg-[#111836]"
+          className="glass-surface rounded-2xl px-4 py-2.5 text-sm font-medium outline-none focus:border-indigo-500"
         >
           <option value="All">All Work Modes</option>
           <option value="Remote">Remote</option>
