@@ -54,6 +54,9 @@ export const vaultService = {
   },
   downloadBlob: (id: string) =>
     api.get('/vault/download.php', { params: { id }, responseType: 'blob' }),
+  detail: (id: string) => api.get('/vault/detail.php', { params: { id } }),
+  update: (payload: { id: string; title: string; category: string; notes?: string }) =>
+    api.post('/vault/update.php', payload),
   delete: (id: string) => api.post('/vault/delete.php', { id }),
 };
 

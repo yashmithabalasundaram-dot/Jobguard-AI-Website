@@ -4,7 +4,7 @@ import { vaultService } from '../services/endpoints';
 import { useApp } from '../store/AppContext';
 import { VaultDocument } from '../types';
 
-const CATEGORIES = ['All', 'Offer Letter', 'Payslip', 'Experience Letter', 'ID Proof', 'Other'];
+const CATEGORIES = ['All', 'Offer Letter', 'Payslip', 'Experience Letter', 'Other Documents'];
 
 export const VaultPage: React.FC = () => {
   const [docs, setDocs] = useState<VaultDocument[]>([]);
@@ -36,7 +36,7 @@ export const VaultPage: React.FC = () => {
     e.preventDefault();
     if (!file) return showToast('Select a file first');
     const fd = new FormData();
-    fd.append('file', file);
+    fd.append('document', file);
     fd.append('title', title.trim() || file.name);
     fd.append('category', uploadCat);
     setUploading(true);
@@ -150,7 +150,10 @@ export const VaultPage: React.FC = () => {
                 </div>
                 <div className="min-w-0">
                   <p className="truncate text-sm font-bold">{d.title}</p>
-                  <p className="truncate text-xs text-slate-500 dark:text-slate-300">{d.category} • {(d.file_size / 1024).toFixed(1)} KB</p>
+                  <p className="truncate text-xs text-slate-500 dark:text-slate-300">
+                    {d.category} • {(d.file_size / 1024).toFixed(1)} KB
+                    {d.created_at ? ` • ${String(d.created_at).slice(0, 10)}` : ''}
+                  </p>
                 </div>
               </div>
               <div className="flex gap-1.5">
